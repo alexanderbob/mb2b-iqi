@@ -1,0 +1,8 @@
+<ItemQualityWidget
+    WidthSizePolicy="StretchToParent"
+    HeightSizePolicy="StretchToParent"
+    Brush="Inventory.IQI_RadialGlow"
+    ModifierId="@IQI_ModifierId"
+    IsVisible="@IQI_IsItemNotNull"
+    DoNotAcceptEvents="true"
+/>

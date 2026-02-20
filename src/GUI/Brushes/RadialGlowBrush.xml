@@ -1,0 +1,7 @@
+<Brushes>
+    <Brush Name="Inventory.IQI_RadialGlow">
+        <Layers>
+            <Layer Sprite="Inventory\\RadialGradient" ColorFactor="1" AlphaFactor="1"/>
+        </Layers>
+    </Brush>
+</Brushes>

@@ -1,0 +1,6 @@
+bin/
+obj/
+*.user
+Directory.Build.user.props
+.vs/
+.vscode/
