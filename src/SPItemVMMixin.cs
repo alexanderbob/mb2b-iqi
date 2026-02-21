@@ -11,7 +11,7 @@ namespace ItemQualityIndicator
         public SPItemVMMixin(SPItemVM vm) : base(vm) { }
 
         [DataSourceProperty]
-        public string IQI_ModifierId => ViewModel?.ItemRosterElement.EquipmentElement.ItemModifier?.StringId ?? "";
+        public string IQI_ModifierId => ViewModel?.ItemRosterElement?.EquipmentElement.ItemModifier?.StringId ?? "";
 
         [DataSourceProperty]
         public bool IQI_IsItemNotNull => ViewModel?.ItemRosterElement.EquipmentElement.Item != null;

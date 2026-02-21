@@ -1,15 +1,13 @@
 <Module>
   <Id value="ItemQualityIndicator"/>
   <Name value="Item Quality Indicator"/>
-  <Version value="v0.0.1"/>
+  <Version value="0.0.1"/>
   <SingleplayerModule value="true"/>
   <MultiplayerModule value="false"/>
   <DependedModules>
     <DependedModule Id="Native"/>
     <DependedModule Id="SandBoxCore"/>
     <DependedModule Id="Sandbox"/>
-    <DependedModule Id="CustomBattle"/>
-    <DependedModule Id="StoryMode"/>
     <DependedModule Id="Bannerlord.UIExtenderEx"/>
   </DependedModules>
   <SubModules>

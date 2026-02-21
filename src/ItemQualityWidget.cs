@@ -34,16 +34,7 @@ namespace ItemQualityIndicator
             }
 
             IsVisible = true;
-            Color = ModifierId.ToLower() switch
-            {
-                ""           => new Color(128, 128, 128, 1),
-                "crude"      => Color.FromUint(0xFF999999), // Grey
-                "rough"      => Color.FromUint(0xFF66CC66), // Green
-                "fine"       => Color.FromUint(0xFF9966CC), // Purple
-                "masterwork" => Color.FromUint(0xFFFFD700), // Gold
-                "legendary"  => Color.FromUint(0xFFFF6600), // Orange
-                _            => new Color(0, 0, 0, 1)      // Transparent
-            };
+            Color = ItemQualityConfig.GetColorForModifier(ModifierId);
         }
     }
 }
